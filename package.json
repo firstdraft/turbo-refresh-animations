@@ -1,16 +1,14 @@
 {
   "name": "turbo-refresh-animations",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "CSS class-based animations for Turbo page refresh morphs with form protection",
   "main": "index.js",
   "type": "module",
   "exports": {
-    ".": "./index.js",
-    "./turbo-refresh-animations.js": "./turbo-refresh-animations.js"
+    ".": "./index.js"
   },
   "files": [
-    "index.js",
-    "turbo-refresh-animations.js"
+    "index.js"
   ],
   "keywords": [
     "turbo",

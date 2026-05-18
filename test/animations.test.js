@@ -7,7 +7,7 @@ import {
   buildNewBody,
 } from "./helpers.js"
 
-import "../turbo-refresh-animations.js"
+import "../index.js"
 
 function setLocation(path) {
   window.history.replaceState({}, "", path)

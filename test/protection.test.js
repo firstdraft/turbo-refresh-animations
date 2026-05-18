@@ -13,7 +13,7 @@ import {
 } from "./helpers.js"
 
 // Import the library (installs event listeners on first import)
-import "../turbo-refresh-animations.js"
+import "../index.js"
 
 function setLocation(path) {
   window.history.replaceState({}, "", path)
